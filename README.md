@@ -40,4 +40,4 @@ The application allows users to browse stores, view available products, manage a
 ## Notes
 
 This project was developed as part of a university team project at Harokopio University of Athens.
-Members of the team Anastasia Kanistra, Mario Tafani and Alexandra Anna Amvrazi.
+Members of the team are Anastasia Kanistra, Mario Tafani and Alexandra Anna Amvrazi.
